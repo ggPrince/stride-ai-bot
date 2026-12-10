@@ -1,0 +1,13 @@
+# Environment variables & secrets
+.env
+
+# Database & media
+*.db
+media/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/

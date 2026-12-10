@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: stride-ai-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: CHANNEL_ID
+        value: "@Stride_Ai"
+      - key: BOT_USERNAME
+        value: "@StrideAiiBot"
+      - key: ADMIN_CHAT_ID
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: "gemini-3.6-flash"
+      - key: SCHEDULE_HOURS
+        value: "09:00,12:30,15:30,18:30,21:30"
